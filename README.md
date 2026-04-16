@@ -8,5 +8,7 @@ The behavior shown in this repo is that the plugins from the extended config are
 1. `yarn`
 2. `yarn rspack serve`
 3. Observe that `MyPlugin: The Rspack build process is starting!` is in the output, but `MyBasePlugin: The Rspack build process is starting!` is not.
-4. In `rspack.config.ts` uncomment the `...` in plugins.
-5. Observe that the output from both plugins is present.
+4. `yarn tsc` -> no type errors
+5. In `rspack.config.ts` uncomment the `...` in plugins.
+6. Observe that the output from both plugins is present.
+7. `yarn tsc` -> `Type '"..."' is not assignable to type 'Plugin'.`
